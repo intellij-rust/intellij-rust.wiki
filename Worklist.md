@@ -20,3 +20,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Annotate private or public, for example E0451, 
 * Autocomplete self parameter correct https://github.com/intellij-rust/intellij-rust/pull/1967
 * Start working on test support for example java (Pre work on rustc need to be done)
+
+@mkaput:
+* Lurking around and yelling on typos and bad formatting in PRs
