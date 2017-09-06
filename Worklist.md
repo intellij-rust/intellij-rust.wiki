@@ -18,5 +18,5 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 @farodin91:
 * Annotate private or public, for example E0451, 
-* Autocomplete self parameter correct PR#1967
+* Autocomplete self parameter correct https://github.com/intellij-rust/intellij-rust/pull/1967
 * Start working on test support for example java (Pre work on rustc need to be done)
