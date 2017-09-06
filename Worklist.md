@@ -7,6 +7,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 * Review pending pull requests
 
+* Refactor items owner to avoid coping items
+
 * Write about worklist in CONTRIBUTING.md
 
 
