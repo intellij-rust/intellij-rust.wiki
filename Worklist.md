@@ -4,6 +4,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 @matklad:
 * Add a note to tools news about the release
 * Switch build to Kotlin DSL.
+* Bump idea dep
 
 @vlad20012:
 * Make the truly ultimate type inference
