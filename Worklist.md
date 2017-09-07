@@ -2,6 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 @matklad:
+* Try to speed things up
 * Make a release before @vlad20012 commits the Ültimate type inference.
 * Add a note to tools new about the release
 * Write about worklist in CONTRIBUTING.md
