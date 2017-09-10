@@ -7,6 +7,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * kill org.assertj:assertj-core:3.2.0
 
 @vlad20012:
+* Write docs for type inference engine
+* Land #1711 PR
+* Experiment with type checkings
 * Make the truly ultimate type inference
 * (a little bit later) Start implementing macros
 
