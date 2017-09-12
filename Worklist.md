@@ -2,7 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 @matklad:
-* Switch build to Kotlin DSL.
+* Land #1711 PR
 * Bump idea dep
 * kill org.assertj:assertj-core:3.2.0
 
