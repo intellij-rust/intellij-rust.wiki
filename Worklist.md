@@ -3,7 +3,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 @matklad:
 * investigate lambdas identity
-* Land PR about macro parsing
 * kill org.assertj:assertj-core:3.2.0
 
 @vlad20012:
