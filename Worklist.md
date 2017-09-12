@@ -2,8 +2,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 @matklad:
-* Land #1711 PR
+* Land PR about macro parsing
 * Bump idea dep
+* Land #1711 PR
 * kill org.assertj:assertj-core:3.2.0
 
 @vlad20012:
