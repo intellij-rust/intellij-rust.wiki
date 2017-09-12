@@ -4,12 +4,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 @matklad:
 * investigate lambdas identity
 * Land PR about macro parsing
-* Land #1711 PR
 * kill org.assertj:assertj-core:3.2.0
 
 @vlad20012:
-* Write docs for type inference engine
-* Land #1711 PR
 * Experiment with type checking
 * Make the truly ultimate type inference
 * (a little bit later) Start implementing macros
