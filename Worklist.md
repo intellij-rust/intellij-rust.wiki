@@ -19,6 +19,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 @farodin91:
 * Autocomplete self parameter correct https://github.com/intellij-rust/intellij-rust/pull/1967
 * Start working on test support for example java (Pre work on rustc need to be done)
+* Extend StatementUpDownMover and unify tests
 
 @mkaput:
 * Lurking around and yelling on typos and bad formatting in PRs
