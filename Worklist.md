@@ -4,6 +4,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 @matklad:
 * kill org.assertj:assertj-core:3.2.0
 * Investigate CLion/Cargo deadlock (on windows(?))
+* Fix all compilation warnings
 
 @vlad20012:
 * Experiment with type checking
