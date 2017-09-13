@@ -19,7 +19,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Type parameters in paths e.g. Vec<u32>::new();
 
 @farodin91:
-* Autocomplete self parameter correct https://github.com/intellij-rust/intellij-rust/pull/1967
 * Start working on test support for example java (Pre work on rustc need to be done)
 * Extend StatementUpDownMover and unify tests
 
