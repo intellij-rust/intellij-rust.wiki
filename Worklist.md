@@ -8,7 +8,10 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 @vlad20012:
 * Experiment with type checking
+* Write some issues
 * Make the truly ultimate type inference
+  * Fix deref-coerced method receiver substitution
+  * Rewrite ImplLookup
 * (a little bit later) Start implementing macros
 
 @kumbayo:
