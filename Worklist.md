@@ -2,8 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 @matklad:
-* investigate lambdas identity
 * kill org.assertj:assertj-core:3.2.0
+* Investigate CLion/Cargo deadlock (on windows(?))
 
 @vlad20012:
 * Experiment with type checking
