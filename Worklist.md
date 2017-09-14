@@ -6,6 +6,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Module-less project model
 
 @vlad20012:
+* Integrate us into rust's impl period
 * Write some issues
 * Make the truly ultimate type inference
   * Fix deref-coerced method receiver substitution
