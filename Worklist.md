@@ -13,8 +13,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * (a little bit later) Start implementing macros
 
 [@kumbayo]:
-* Primitive resolving improvements e.g. primitive::method()
-* Show extern elements in the Structure view
+* Show extern elements and macros in the Structure view
 * Immediately update the Structure view on text/code structure changes
 * Type parameters in paths e.g. Vec<u32>::new();
 
