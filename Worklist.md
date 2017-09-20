@@ -26,7 +26,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Lurking around and yelling on typos and bad formatting in PRs
 
 [@Undin]:
-* Support impls for type parameter [1735](https://github.com/intellij-rust/intellij-rust/issues/1735)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
