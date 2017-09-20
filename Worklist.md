@@ -20,7 +20,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@farodin91]:
 * Start working on test support for example java (Pre work on rustc need to be done)
-* Extend StatementUpDownMover and unify tests
 * Extend current state of method extraction
 
 [@mkaput]:
