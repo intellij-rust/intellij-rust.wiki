@@ -26,6 +26,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Lurking around and yelling on typos and bad formatting in PRs
 
 [@Undin]:
+* [1748](https://github.com/intellij-rust/intellij-rust/issues/1748)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
