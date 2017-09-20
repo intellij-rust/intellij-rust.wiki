@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* https://github.com/intellij-rust/intellij-rust/issues/1678
 * work through recent exception
 * Investigate CLion/Cargo deadlock (on windows(?))
 * Module-less project model
