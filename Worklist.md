@@ -2,6 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
+* Issues and PRs
 * Investigate CLion/Cargo deadlock (on windows(?))
 * Module-less project model
 
