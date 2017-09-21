@@ -26,6 +26,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@Undin]:
 * [1748](https://github.com/intellij-rust/intellij-rust/issues/1748)
+* [1759](https://github.com/intellij-rust/intellij-rust/issues/1759)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
