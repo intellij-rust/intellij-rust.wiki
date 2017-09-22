@@ -5,7 +5,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Module-less project model
 
 [@vlad20012]:
-* Write some issues
+* Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753)
 * Make the truly ultimate type inference
   * Fix deref-coerced method receiver substitution
   * Rewrite ImplLookup
