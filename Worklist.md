@@ -24,7 +24,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Lurking around and yelling on typos and bad formatting in PRs
 
 [@Undin]:
-* update gradle
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
