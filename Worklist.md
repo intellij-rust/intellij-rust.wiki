@@ -12,6 +12,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * (a little bit later) Start implementing macros
 
 [@kumbayo]:
+* Fix wrong E0308 when passing a *mut T to a function expecting a *const T
 * Show extern elements and macros in the Structure view
 * Immediately update the Structure view on text/code structure changes
 
