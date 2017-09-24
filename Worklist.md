@@ -14,7 +14,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@kumbayo]:
 * Show extern elements and macros in the Structure view
 * Immediately update the Structure view on text/code structure changes
-* Type parameters in paths e.g. Vec<u32>::new();
 
 [@farodin91]:
 * Start working on test support for example java (Pre work on rustc need to be done)
