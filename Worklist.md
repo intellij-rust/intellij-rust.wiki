@@ -16,9 +16,10 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * (a little bit later) Start implementing macros
 
 [@kumbayo]:
-* Fix wrong E0308 when passing a *mut T to a function expecting a *const T
-* Show extern elements and macros in the Structure view
+* Fix wrong (currently hidden) E0308 when passing a &T to a function expecting a *const T
 * Immediately update the Structure view on text/code structure changes
+* Make (currently disabled) "unresolved reference" inspection work on all kind of unresolved reference
+(other than modules and enums) to find stuff that needs work
 
 [@farodin91]:
 * Start working on test support for example java (Pre work on rustc need to be done)
