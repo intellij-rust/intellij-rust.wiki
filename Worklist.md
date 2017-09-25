@@ -2,7 +2,11 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* Module-less project model
+* Module-less project model (https://github.com/intellij-rust/intellij-rust/tree/impl)
+* Investigate memory usage
+* Investigate performance
+* Setup performance tests?
+
 
 [@vlad20012]:
 * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753)
