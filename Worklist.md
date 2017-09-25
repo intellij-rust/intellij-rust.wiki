@@ -22,8 +22,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 (other than modules and enums) to find stuff that needs work
 
 [@farodin91]:
-* Start working on test support for example java (Pre work on rustc need to be done)
+* Start working on test support for example java (wait for merging #https://github.com/rust-lang/rust/pull/44813)
 * Extend current state of method extraction
+* Annotate cargo toml with line marker docs 
 
 [@mkaput]:
 * Lurking around and yelling on typos and bad formatting in PRs
