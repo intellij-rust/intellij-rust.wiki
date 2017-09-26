@@ -3,6 +3,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]:
 * Module-less project model (https://github.com/intellij-rust/intellij-rust/tree/impl)
+* MissingToolchainNotifications needs some love
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
