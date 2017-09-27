@@ -5,7 +5,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Module-less project model (https://github.com/intellij-rust/intellij-rust/tree/impl)
   * concurrency audit
   * docz!!!
+* extrakt ktstdlibext from utils
 * MissingToolchainNotifications needs some love
+* Update grammar kit
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
