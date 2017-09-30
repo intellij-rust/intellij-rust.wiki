@@ -37,6 +37,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@Undin]:
 * Thinking about [1593](https://github.com/intellij-rust/intellij-rust/issues/1593)
+* [1790](https://github.com/intellij-rust/intellij-rust/issues/1790)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
