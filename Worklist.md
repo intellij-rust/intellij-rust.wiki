@@ -22,7 +22,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * (a little bit later) Start implementing macros
 
 [@kumbayo]:
-* Fix wrong (currently hidden) E0308 when passing a &T to a function expecting a *const T
+* Support explicity typed self `fn foo(self: Box<Self>)`
+* Show no error on `unsafe impl<#[may_dangle] T> Drop for Vec<T>` because of #[may_dangle] attribute
 * Immediately update the Structure view on text/code structure changes
 * Make (currently disabled) "unresolved reference" inspection work on all kind of unresolved reference
 (other than modules and enums) to find stuff that needs work
