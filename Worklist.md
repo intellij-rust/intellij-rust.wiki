@@ -2,10 +2,12 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
+* make release
 * extrakt ktstdlibext from utils
+* Update grammar kit
+* Fix EAPs
 * move toolchain to CargoProjects
 * MissingToolchainNotifications needs some love
-* Update grammar kit
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
