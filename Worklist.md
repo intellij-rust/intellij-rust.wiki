@@ -2,9 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* #1798
-* Fix Fix By Text
 * extrakt ktstdlibext from utils
+* move toolchain to CargoProjects
 * MissingToolchainNotifications needs some love
 * Update grammar kit
 * Investigate memory usage
