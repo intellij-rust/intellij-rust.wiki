@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* ping contributors
 * non-root Cargo.toml
 * extrakt ktstdlibext from utils
 * Update grammar kit
