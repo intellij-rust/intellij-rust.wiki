@@ -2,9 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* Module-less project model (https://github.com/intellij-rust/intellij-rust/tree/impl)
-  * concurrency audit
-  * docz!!!
 * #1798
 * Fix Fix By Text
 * extrakt ktstdlibext from utils
