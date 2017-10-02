@@ -3,6 +3,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]:
 * extrakt ktstdlibext from utils
+* Kill modulesWithCargoProject
 * Update grammar kit
 * Fix EAPs
 * move toolchain to CargoProjects
