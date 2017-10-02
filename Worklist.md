@@ -3,6 +3,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]:
 * make release
+* ping contributors
 * extrakt ktstdlibext from utils
 * Update grammar kit
 * Fix EAPs
