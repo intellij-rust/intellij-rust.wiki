@@ -14,6 +14,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@vlad20012]:
+* Write about E-Mentor to Contributing.md
 * Make the truly ultimate type inference
   * Rewrite ImplLookup
   * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753) (it's blocked on previous option)
