@@ -12,7 +12,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
-
+* check if we can use TestDialogManager for some of our tests?
 
 [@vlad20012]:
 * Write about E-Mentor to Contributing.md
