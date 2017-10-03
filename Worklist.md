@@ -23,7 +23,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * (a little bit later) Start implementing macros
 
 [@kumbayo]:
-* Support explicity typed self `fn foo(self: Box<Self>)`
+* Continue work on [#1802](https://github.com/intellij-rust/intellij-rust/pull/1802)
 * Show no error on `unsafe impl<#[may_dangle] T> Drop for Vec<T>` because of #[may_dangle] attribute
 * Immediately update the Structure view on text/code structure changes
 * Make (currently disabled) "unresolved reference" inspection work on all kind of unresolved reference
