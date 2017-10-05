@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* Take a look at CommandLineTokenizer
 * Update grammar kit
 * Fix EAPs
 * move toolchain to CargoProjects
