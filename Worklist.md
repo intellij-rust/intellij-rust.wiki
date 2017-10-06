@@ -2,6 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
+* Follow up on https://github.com/intellij-rust/intellij-rust/pull/1828
 * New getting started guide
 * Investigate memory usage
 * Investigate performance
