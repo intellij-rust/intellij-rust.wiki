@@ -28,7 +28,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Start working on test support for example java (wait for merging #https://github.com/rust-lang/rust/pull/44813)
 * Extend current state of method extraction
 * Annotate cargo toml with line marker docs 
-* fix issue fill match arms
 
 [@mkaput]:
 * Lurking around and yelling on typos and bad formatting in PRs
