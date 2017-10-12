@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* Toolchain should use path
 * New getting started guide
 * Investigate memory usage
 * Investigate performance
