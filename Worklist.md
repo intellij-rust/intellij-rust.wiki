@@ -2,7 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* New getting started guide
+* Attach comments to match arms
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
