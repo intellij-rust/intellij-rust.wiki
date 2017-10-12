@@ -27,7 +27,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@farodin91]:
 * Start working on test support for example java (wait for merging #https://github.com/rust-lang/rust/pull/44813)
 * Extend current state of method extraction (currently working on return parameter)
-* Annotate cargo toml with line marker docs 
+* Annotate cargo toml with line marker docs
+* convention get PR merged
+* Make hint smarter [1850](https://github.com/intellij-rust/intellij-rust/issues/1850)
 
 [@mkaput]:
 * Lurking around and yelling on typos and bad formatting in PRs
