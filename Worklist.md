@@ -1,7 +1,8 @@
 This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
-[@matklad]:
+[@matklad]: 
+* Follow up on https://github.com/intellij-rust/intellij-rust/pull/1849
 * Attach comments to match arms
 * Investigate memory usage
 * Investigate performance
