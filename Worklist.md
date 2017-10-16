@@ -3,6 +3,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]:
 * Attach comments to match arms
+* RsProjectTasksRunner should handle several linked projects
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
