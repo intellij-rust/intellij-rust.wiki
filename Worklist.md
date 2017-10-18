@@ -6,6 +6,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Rename parentOfType? (bikeshed the name?)
 * Follow up on https://github.com/intellij-rust/intellij-rust/pull/1849
 * Follow up on https://github.com/intellij-rust/intellij-rust/pull/1862
+* https://github.com/intellij-rust/intellij-rust/issues/1876
 * https://github.com/intellij-rust/intellij-rust/issues/1753#issuecomment-331913242
 * Attach comments to match arms
 * Investigate memory usage
