@@ -2,6 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
+* Audit thread safety of `RustProjectSettingsService`
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * Follow up on https://github.com/intellij-rust/intellij-rust/pull/1849 and https://github.com/intellij-rust/intellij-rust/pull/1868
