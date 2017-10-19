@@ -4,7 +4,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@matklad]: 
 * match -> !
 * create executable in import project?
-* Audit thread safety of `RustProjectSettingsService`
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * https://github.com/intellij-rust/intellij-rust/issues/1876
