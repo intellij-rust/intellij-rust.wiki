@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* match -> !
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * https://github.com/intellij-rust/intellij-rust/issues/1876
@@ -15,6 +14,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Reenable private property naming inspection
 
 [@vlad20012]:
+* match -> ! (see poe branch for a test)
 * Write about E-Mentor to Contributing.md
 * Make the truly ultimate type inference
   * Rewrite ImplLookup
