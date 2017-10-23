@@ -2,6 +2,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
+* Release
+* Select current project
+* Merge https://github.com/intellij-rust/intellij-rust/pull/1894#discussion_r146138944
 * Revive nightly&EAP tests
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
