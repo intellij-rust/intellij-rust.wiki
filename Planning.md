@@ -31,7 +31,7 @@ Backlog:
 * Cargo/RLS error annotator
 
 
-* Fix all the bugs
+* Fix all the bugs :stuck_out_tongue_winking_eye:
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
