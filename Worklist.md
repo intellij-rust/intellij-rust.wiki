@@ -2,6 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
+* Drop 2017.1
 * Revive nightly&EAP tests
 * Select current project
 * Rename RsCompositeElement -> RsElement
