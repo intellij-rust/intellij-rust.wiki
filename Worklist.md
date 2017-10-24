@@ -2,8 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* Select current project
 * Revive nightly&EAP tests
+* Select current project
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * https://github.com/intellij-rust/intellij-rust/issues/1876
