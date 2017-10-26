@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* -WALL
 * Drop 2017.1
 * Revive nightly&EAP tests (pin EAP version)
 * Select current project
