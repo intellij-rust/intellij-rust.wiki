@@ -16,7 +16,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Reenable private property naming inspection
 
 [@vlad20012]:
-* match -> ! (see poe branch for a test)
+* match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 * Write about E-Mentor to Contributing.md
 * Make the truly ultimate type inference
   * Rewrite ImplLookup
