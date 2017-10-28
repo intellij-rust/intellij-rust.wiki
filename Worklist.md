@@ -2,8 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* Drop 2017.1
-* Revive nightly&EAP tests (pin EAP version)
+* Revive rust nightly testing
 * Select current project
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
