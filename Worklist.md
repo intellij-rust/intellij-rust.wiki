@@ -4,9 +4,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@matklad]: 
 * Revive rust nightly testing
 * Ask gromopetr:
-  - Is there IntelliJ implementation of `java.nio.Path` which handled tmpfs
   - How do I solve (Path/findFileByIoFile) problem?
-* Select current project
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * https://github.com/intellij-rust/intellij-rust/issues/1876
