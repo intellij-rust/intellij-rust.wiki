@@ -5,8 +5,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Revive rust nightly testing
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
-* https://github.com/intellij-rust/intellij-rust/issues/1876
-* https://github.com/intellij-rust/intellij-rust/issues/1753#issuecomment-331913242 (https://github.com/intellij-rust/intellij-rust/compare/none-is-const)
 * Attach comments to match arms
 * Investigate memory usage
 * Investigate performance
