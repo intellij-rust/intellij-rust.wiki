@@ -5,7 +5,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Revive rust nightly testing
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
-* Attach comments to match arms
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
