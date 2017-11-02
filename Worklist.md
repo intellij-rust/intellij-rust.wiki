@@ -3,8 +3,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]: 
 * Revive rust nightly testing
-* Ask gromopetr:
-  - How do I solve (Path/findFileByIoFile) problem?
 * Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * https://github.com/intellij-rust/intellij-rust/issues/1876
