@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* https://mail.google.com/mail/u/1/#inbox/15f6d21919c2e3c3
 * https://github.com/intellij-rust/intellij-rust/issues/1923#issuecomment-340611415
 * https://mail.google.com/mail/u/1/#inbox/15f6d56d107a5a05
 * Version info label on new project dialog is not updated properly
