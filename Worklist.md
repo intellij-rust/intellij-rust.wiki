@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* https://mail.google.com/mail/u/1/#inbox/15f6d56d107a5a05
 * Version info label on new project dialog is not updated properly
 * Revive rust nightly testing
 * Ask gromopetr:
