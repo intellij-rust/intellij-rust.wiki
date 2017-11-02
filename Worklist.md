@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* Version info label on new project dialog is not updated properly
 * Revive rust nightly testing
 * Ask gromopetr:
   - Is there IntelliJ implementation of `java.nio.Path` which handled tmpfs
