@@ -3,13 +3,10 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]: 
 * https://github.com/intellij-rust/intellij-rust/issues/1937#issuecomment-342650732
-* cleanup return points highlighter
-* Rename RsCompositeElement -> RsElement
 * Rename parentOfType? (bikeshed the name?)
 * Investigate memory usage
 * Investigate performance
 * Setup performance tests?
-* check if we can use TestDialogManager for some of our tests?
 * Reenable private property naming inspection
 
 [@vlad20012]:
