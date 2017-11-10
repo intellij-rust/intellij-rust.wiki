@@ -2,6 +2,17 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
+* Fix
+```
+Caused by: com.intellij.execution.ExecutionException: Cannot start process, the working directory '<старый путь к проекту>' does not exist
+    at com.intellij.execution.configurations.GeneralCommandLine.checkWorkingDirectory(GeneralCommandLine.java:428)
+    at com.intellij.execution.configurations.GeneralCommandLine.createProcess(GeneralCommandLine.java:373)
+    at com.intellij.execution.process.OSProcessHandler.<init>(OSProcessHandler.java:45)
+    at com.intellij.execution.process.CapturingProcessHandler.<init>(CapturingProcessHandler.java:38)
+    at org.rust.cargo.toolchain.Rustup.exec(Rustup.kt:62)
+    at org.rust.cargo.toolchain.Rustup.exec$default(Rustup.kt:61)
+    at org.rust.cargo.toolchain.Rustup.downloadStdlib(Rustup.kt:36)
+```
 * Fix output scrolling behaviour
 * Invent our own dialog wrapper for testing
 * switch to kotlinx-serialization from GSON (Kotlin 1.1.50 is needed)
