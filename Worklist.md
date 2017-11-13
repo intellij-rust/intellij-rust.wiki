@@ -14,13 +14,14 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Reenable private property naming inspection
 
 [@vlad20012]:
-* match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
-* Write about E-Mentor to Contributing.md
+* Investigate performance & memory usage
 * Make the truly ultimate type inference
-  * Rewrite ImplLookup
+  * Method ambiguity resolution (whene multiple methods with the same name but in different impls with different trait bounds)
+  * Enable `impl<T: Bound> Trait for T {}`
+  * Enable associated type bindings (`Iterator<Item=T>`)
+  * Better support trait objects
   * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753) (it's blocked on previous option)
-  * Fix deref-coerced method receiver substitution
-* (a little bit later) Start implementing macros
+  * match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 
 [@kumbayo]:
 * Do not require `#[macro_export]` for macros inside the same crate
