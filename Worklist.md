@@ -2,7 +2,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* Fix output scrolling behaviour
+* Investigate expression parser
 * Invent our own dialog wrapper for testing
 * switch to kotlinx-serialization from GSON (Kotlin 1.1.50 is needed)
 * Check why parser produces bare (abstract) expressions
