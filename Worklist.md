@@ -2,10 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* Investigate expression parser
-* Invent our own dialog wrapper for testing
+* Investigate expression parser (Check why parser produces bare (abstract) expressions)
 * switch to kotlinx-serialization from GSON (Kotlin 1.1.50 is needed)
-* Check why parser produces bare (abstract) expressions
 * https://github.com/intellij-rust/intellij-rust/issues/1937#issuecomment-342650732
 * Rename parentOfType? (bikeshed the name?)
 * Investigate memory usage
