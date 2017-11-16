@@ -2,12 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* switch to kotlinx-serialization from GSON (Kotlin 1.1.50 is needed)
 * Rename parentOfType? (bikeshed the name?)
-* Investigate memory usage
-* Investigate performance
-* Setup performance tests?
-* Reenable private property naming inspection
+* Find more spikes for macros.
 
 [@vlad20012]:
 * Investigate performance & memory usage
