@@ -35,9 +35,13 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Support Sized, Send & Sync traits auto-derive ([1751](https://github.com/intellij-rust/intellij-rust/issues/1751))
 * Sized error annotations and quick fixes
 
+[@oleg-semenov]:
+* Trying [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
+
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
 [@kumbayo]: https://github.com/kumbayo
 [@farodin91]: https://github.com/farodin91
 [@mkaput]: https://github.com/mkaput
 [@Undin]: https://github.com/Undin
+[@oleg-semenov]: https://github.com/oleg-semenov
