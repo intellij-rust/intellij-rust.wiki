@@ -2,8 +2,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]: 
-* `?` for option
-* Rename parentOfType? (bikeshed the name?)
+* fix comment at the first column
+* refactor statement up/down mover
 * Find more spikes for macros.
 * IDEs blog post
 
