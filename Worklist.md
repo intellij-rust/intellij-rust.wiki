@@ -4,6 +4,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@matklad]: 
 * Rename parentOfType? (bikeshed the name?)
 * Find more spikes for macros.
+* IDEs blog post
 
 [@vlad20012]:
 * Investigate performance & memory usage
