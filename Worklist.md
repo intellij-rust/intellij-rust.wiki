@@ -10,11 +10,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@vlad20012]:
 * Investigate performance & memory usage
 * Make the truly ultimate type inference
-  * Method ambiguity resolution (whene multiple methods with the same name but in different impls with different trait bounds)
-  * Enable `impl<T: Bound> Trait for T {}`
   * Enable associated type bindings (`Iterator<Item=T>`)
   * Better support trait objects
-  * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753) (it's blocked on previous option)
+  * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753)
   * match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 
 [@kumbayo]:
