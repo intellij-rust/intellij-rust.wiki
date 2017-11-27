@@ -3,9 +3,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@matklad]:
 * PRs
-* make a release
-* clippy
-* Find more spikes for macros.
+* merge if-std macro PR
 * IDEs blog post
 
 [@vlad20012]:
