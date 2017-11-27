@@ -4,8 +4,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@matklad]:
 * PRs
 * make a release
-* fix comment at the first column
-* refactor statement up/down mover
+* clippy
 * Find more spikes for macros.
 * IDEs blog post
 
