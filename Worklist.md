@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
 [@matklad]:
-* PRs
 * merge if-std macro PR
 * IDEs blog post
 
