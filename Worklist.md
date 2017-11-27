@@ -1,7 +1,9 @@
 This page contains a short-term worklist for IntelliJ-Rust contributors
 
 
-[@matklad]: 
+[@matklad]:
+* PRs
+* make a release
 * fix comment at the first column
 * refactor statement up/down mover
 * Find more spikes for macros.
