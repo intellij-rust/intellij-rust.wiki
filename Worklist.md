@@ -14,7 +14,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 
 [@kumbayo]:
-* Do not require `#[macro_export]` for macros inside the same crate
 * Properly handle multiple `#[derive(Xxx)]` attributes
 * Show no error on `unsafe impl<#[may_dangle] T> Drop for Vec<T>` because of #[may_dangle] attribute
 * Immediately update the Structure view on text/code structure changes
