@@ -32,6 +32,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Sized error annotations and quick fixes
 * Auto import intension ([1737](https://github.com/intellij-rust/intellij-rust/issues/1737))
 * Module visibility
+* [2081](https://github.com/intellij-rust/intellij-rust/issues/2081)
 
 [@oleg-semenov]:
 * Trying [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
