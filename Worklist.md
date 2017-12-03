@@ -16,7 +16,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@kumbayo]:
 * Properly handle multiple `#[derive(Xxx)]` attributes
 * Show no error on `unsafe impl<#[may_dangle] T> Drop for Vec<T>` because of #[may_dangle] attribute
-* Immediately update the Structure view on text/code structure changes
 * Make (currently disabled) "unresolved reference" inspection work on all kind of unresolved reference
 (other than modules and enums) to find stuff that needs work
 
