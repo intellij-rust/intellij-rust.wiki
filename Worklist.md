@@ -33,8 +33,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Go to type declaration ([2102](https://github.com/intellij-rust/intellij-rust/issues/2102))
 
 [@oleg-semenov]:
-* Type inference of `impl Trait` [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
-* Trying Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
+* Finished: Type inference of `impl Trait` [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
+* Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
