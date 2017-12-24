@@ -30,6 +30,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Support Sized, Send & Sync traits auto-derive ([1751](https://github.com/intellij-rust/intellij-rust/issues/1751))
 * Sized error annotations and quick fixes
 * Auto import intension ([1737](https://github.com/intellij-rust/intellij-rust/issues/1737))
+  * Support reexports
+  * Inspection instead of intention
 * Go to type declaration ([2102](https://github.com/intellij-rust/intellij-rust/issues/2102))
 
 [@oleg-semenov]:
