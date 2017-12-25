@@ -33,7 +33,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * ~Initial implementation~
   * Support reexports
   * Inspection instead of intention
-* Go to type declaration ([2102](https://github.com/intellij-rust/intellij-rust/issues/2102))
 
 [@oleg-semenov]:
 * Finished: Type inference of `impl Trait` [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
