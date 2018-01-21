@@ -14,7 +14,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 
 [@kumbayo]:
-* Properly handle multiple `#[derive(Xxx)]` attributes
+* Work on navigation related to trait impls [2163](https://github.com/intellij-rust/intellij-rust/pull/2163)
+* Work on evaluating `#[cfg()]` attributes [2166](https://github.com/intellij-rust/intellij-rust/pull/2166)
 * Make (currently disabled) "unresolved reference" inspection work on all kind of unresolved reference
 (other than modules and enums) to find stuff that needs work
 
