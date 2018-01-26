@@ -1,16 +1,10 @@
 This page contains a short-term worklist for IntelliJ-Rust contributors
 
-
-[@matklad]:
-* merge if-std macro PR
-* IDEs blog post
-
 [@vlad20012]:
 * Investigate performance & memory usage
 * Make the truly ultimate type inference
   * Enable associated type bindings (`Iterator<Item=T>`)
   * Better support trait objects
-  * Fix [#1753](https://github.com/intellij-rust/intellij-rust/issues/1753)
   * match -> ! (see https://github.com/intellij-rust/intellij-rust/compare/poe branch for a test)
 
 [@kumbayo]:
