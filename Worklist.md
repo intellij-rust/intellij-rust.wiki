@@ -20,6 +20,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Lurking around and yelling on typos and bad formatting in PRs
 
 [@Undin]:
+* Look at all PRs
 * Thinking about [1593](https://github.com/intellij-rust/intellij-rust/issues/1593)
 * Const expr evaluation to calculate array size
 * Support Sized, Send & Sync traits auto-derive ([1751](https://github.com/intellij-rust/intellij-rust/issues/1751))
