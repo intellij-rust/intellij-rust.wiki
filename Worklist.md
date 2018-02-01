@@ -1,6 +1,7 @@
 This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@vlad20012]:
+* fix https://github.com/intellij-rust/intellij-rust/issues/1992 and https://github.com/intellij-rust/intellij-rust/issues/1897
 * Investigate performance & memory usage
 * Make the truly ultimate type inference
   * Enable associated type bindings (`Iterator<Item=T>`)
