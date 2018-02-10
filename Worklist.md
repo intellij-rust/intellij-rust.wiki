@@ -29,9 +29,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * ~Initial implementation~
   * Support reexports
   * Inspection instead of intention
-* Fix console links with beta/nightly cargo
 * Check `build` action in CLion
-* Drop 2017.2
 
 [@oleg-semenov]:
 * Finished: Type inference of `impl Trait` [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
