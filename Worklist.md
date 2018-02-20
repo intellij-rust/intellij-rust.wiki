@@ -29,7 +29,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * ~Initial implementation~
   * Support reexports
   * Inspection instead of intention
-* Check `build` action in CLion
+* Implement `build` action for small IDEs
 
 [@oleg-semenov]:
 * Finished: Type inference of `impl Trait` [1692](https://github.com/intellij-rust/intellij-rust/issues/1692)
