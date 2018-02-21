@@ -15,7 +15,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 (other than modules and enums) to find stuff that needs work
 
 [@farodin91]:
-* Cargo.toml stuff
+* Fix ([1930](https://github.com/intellij-rust/intellij-rust/issues/1930))
 
 [@mkaput]:
 * Lurking around and yelling on typos and bad formatting in PRs
