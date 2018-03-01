@@ -28,6 +28,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
   * [x] Initial implementation
   * [x] Support reexports
   * [ ] Inspection instead of intention
+* New debugger API for 2018.1
 
 [@oleg-semenov]:
 * Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
