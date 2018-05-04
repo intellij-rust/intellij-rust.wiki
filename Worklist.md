@@ -2,7 +2,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@vlad20012]:
 * Macros! Macros!! Macros!!!
-* fix https://github.com/intellij-rust/intellij-rust/issues/1992 and https://github.com/intellij-rust/intellij-rust/issues/1897
 * Investigate performance & memory usage
 * Continue to make the truly ultimate type inference
   * Better support trait objects
