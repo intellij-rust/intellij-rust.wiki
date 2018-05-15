@@ -24,7 +24,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Thinking about [1593](https://github.com/intellij-rust/intellij-rust/issues/1593)
 * Support Sized, Send & Sync traits auto-derive ([1751](https://github.com/intellij-rust/intellij-rust/issues/1751))
 * Improve auto import
-* Impove cargo toolwindow
+* Support 2018.2
+* Minor debugger improvements
 
 [@oleg-semenov]:
 * Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
