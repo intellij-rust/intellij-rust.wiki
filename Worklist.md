@@ -24,7 +24,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Thinking about [1593](https://github.com/intellij-rust/intellij-rust/issues/1593)
 * Support Sized, Send & Sync traits auto-derive ([1751](https://github.com/intellij-rust/intellij-rust/issues/1751))
 * Improve auto import
-* Improve quick doc: [667](https://github.com/intellij-rust/intellij-rust/issues/667) [1875](https://github.com/intellij-rust/intellij-rust/issues/1875) [2327](https://github.com/intellij-rust/intellij-rust/issues/2327) and update UI
+* Improve quick doc: [667](https://github.com/intellij-rust/intellij-rust/issues/667) [1875](https://github.com/intellij-rust/intellij-rust/issues/1875) [2327](https://github.com/intellij-rust/intellij-rust/issues/2327)
 
 [@oleg-semenov]:
 * Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
