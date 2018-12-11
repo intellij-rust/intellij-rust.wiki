@@ -29,6 +29,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@oleg-semenov]:
 * Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
 
+[@Jezza]:
+* Ongoing: Expanding the spacing support within the formatter.
+
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
 [@kumbayo]: https://github.com/kumbayo
@@ -36,3 +39,4 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@mkaput]: https://github.com/mkaput
 [@Undin]: https://github.com/Undin
 [@oleg-semenov]: https://github.com/oleg-semenov
+[@Jezza]: https://github.com/Jezza
