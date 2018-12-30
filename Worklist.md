@@ -31,6 +31,8 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 
 [@Jezza]:
 * Ongoing: Expanding the spacing support within the formatter.
+* Poking: Interested how the macro expansion works, and looking to possible improvements...
+* Poking: Gonna poke around and see if there's a formal borrowck impl. (I remember seeing something with Datalog. If that's the case, it should make our borrow checker a lot more consistent with rustc.)
 
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
