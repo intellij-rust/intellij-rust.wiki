@@ -33,6 +33,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Ongoing: Expanding the spacing support within the formatter.
 * Poking: Interested how the macro expansion works, and looking into possible improvements...
 
+[@ArtsiomCh]
+* Ongoing: */// Highlighting \***emphasis text**\* in RustDoc.*
+
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
 [@kumbayo]: https://github.com/kumbayo
@@ -41,3 +44,4 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@Undin]: https://github.com/Undin
 [@oleg-semenov]: https://github.com/oleg-semenov
 [@Jezza]: https://github.com/Jezza
+[@ArtsiomCh]: https://github.com/ArtsiomCh
