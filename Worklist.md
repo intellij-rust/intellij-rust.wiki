@@ -30,8 +30,7 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 * Trying: Quick fixes on type mismatch [1730](https://github.com/intellij-rust/intellij-rust/issues/1730)
 
 [@Jezza]:
-* Ongoing: Expanding the spacing support within the formatter.
-* Poking: Interested how the macro expansion works, and looking into possible improvements...
+* Ongoing: Performance improvements.
 
 [@ArtsiomCh]
 * Ongoing: */// Highlighting \***emphasis text**\* in RustDoc.*
