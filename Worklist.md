@@ -35,10 +35,6 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@ArtsiomCh]
 * Ongoing: */// Highlighting \***emphasis text**\* in RustDoc.*
 
-[@Stzx]
-* Ongoing: "extract function" dialog
-  * Allow to manually select arguments
-
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
 [@kumbayo]: https://github.com/kumbayo
@@ -48,4 +44,3 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@oleg-semenov]: https://github.com/oleg-semenov
 [@Jezza]: https://github.com/Jezza
 [@ArtsiomCh]: https://github.com/ArtsiomCh
-[@Stzx]: https://github.com/Stzx
