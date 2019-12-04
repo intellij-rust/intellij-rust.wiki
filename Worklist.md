@@ -35,6 +35,9 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@ArtsiomCh]
 * Ongoing: */// Highlighting \***emphasis text**\* in RustDoc.*
 
+[@akainth015]:
+* Planning to work on Windows Subsystem for Linux integration
+
 [@matklad]: https://github.com/matklad
 [@vlad20012]: https://github.com/vlad20012
 [@kumbayo]: https://github.com/kumbayo
