@@ -47,3 +47,4 @@ This page contains a short-term worklist for IntelliJ-Rust contributors
 [@oleg-semenov]: https://github.com/oleg-semenov
 [@Jezza]: https://github.com/Jezza
 [@ArtsiomCh]: https://github.com/ArtsiomCh
+[@akainth015]: https://github.com/akainth015
